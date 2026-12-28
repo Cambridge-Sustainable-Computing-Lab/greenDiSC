@@ -377,3 +377,13 @@ You may use [this template](https://docs.google.com/spreadsheets/d/1GEUPeHO6CnJh
 - List of content of this repository, with screenshots.
 - Description of how these are disseminated and made accessible.
 - Date and attendance for any training session/s conducted.
+
+---
+
+### Criteria Version History
+
+| Version | Date | Status | Editor | Description of Changes |
+| --- | --- | --- | --- | --- |
+| 1.0 | 17/10/2024 | Deprecated | Loïc Lannelongue, Anica Araneta | First Bronze criteria created for Central Teams |
+| 2.0 | 17/10/2025 | Deprecated | Loïc Lannelongue, Anica Araneta | Clarified instructions, added suggested resources, made acceptable evidence more explicit, and created new submission form on .doc format |
+| 3.0 | 02/10/2025 | Current | Loïc Lannelongue, Anica Araneta | Aligned with Research Group 4.1 and matched formatting to SPARKHub |
