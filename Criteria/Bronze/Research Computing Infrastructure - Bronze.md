@@ -515,3 +515,11 @@ Monitor energy usage across on-site computing infrastructures managed by the RCI
 - Overall energy usage data.
 - If available, further information on how overall energy usage data is reported, used, and if these feed into sustainability targets or similar.
 - If available, granular data of energy usage across time.
+
+---
+
+### Criteria Version History
+| Version | Date | Status | Editor | Description of Changes |
+| --- | --- | --- | --- | --- |
+| 1.0 | 06/07/2026 | Deprecated | Loïc Lannelongue, Anica Araneta | First Bronze criteria created for RCI Teams |
+| 2.0 | 02/10/2025 | Current | Loïc Lannelongue, Anica Araneta | Aligned with Research Group 4.1 and matched formatting to SPARKHub |
