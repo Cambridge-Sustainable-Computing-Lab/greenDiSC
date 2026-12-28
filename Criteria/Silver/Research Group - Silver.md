@@ -519,3 +519,9 @@ You can list the resource usage of standard use cases as well as outline how it 
 - Is there evidence that the group has listed the software/tools developed?
 - Does the public documentation of the tools include information on resource usage and expected carbon footprint?
 - Is there evidence showing that the documentation is made available to potential users?
+
+---
+### Criteria Version History
+| Version | Date | Status | Editor | Description of Changes |
+| --- | --- | --- | --- | --- |
+| 1.0 | 23/06/2026 | Current | Loïc Lannelongue, Anica Araneta | First Silver criteria created for Research Groups |
